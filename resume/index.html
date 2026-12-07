@@ -27,6 +27,25 @@
     body {
       font-family: 'Lato', Helvetica, sans-serif;
       font-size: 1rem;
+      color: #666;
+      font-smooth: always;
+      /* For Safari and Chrome (WebKit-based browsers) on macOS */
+      -webkit-font-smoothing: antialiased;
+
+      /* For Firefox on macOS */
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+    }
+
+    h3 {
+      font-size: 1rem;
     }
 
     a {
@@ -35,6 +54,21 @@
 
     a:hover {
       color: rgb(4, 132, 187)
+    }
+
+    ul {
+      margin-bottom: 2rem;
+    }
+
+    li {
+      line-height: 1.3rem;
+      margin-bottom: .5rem;
+    }
+
+    p {
+      line-height: 1.3rem;
+      margin: 0;
+      margin-bottom: 1.2rem;
     }
 
     header,
@@ -48,8 +82,8 @@
       margin-bottom: 0;
     }
 
-    p {
-      margin: 0;
+    section {
+      margin-bottom: 2rem;
     }
   </style>
 </head>
@@ -61,28 +95,33 @@
   <main>
 
     <h2>Software Development Engineer in Test, QA Engineer, Automation Engineer</h2>
-
-    <h2>Professional Summary</h2>
-    <p>SDET and QA engineer with 8+ years in dedicated QA roles and 20+ years of web development. Builds Playwright
-      automation in TypeScript and JavaScript and combines exploratory testing with regression coverage, SQL validation,
-      and API testing.
-    </p>
-    <p>Owned weekly release quality for a SaaS platform serving 4,000+ restaurants. Uses GitHub Copilot and Codex to
-      write and refactor test scripts, reviewing output before merge. Develops Python and Node.js utilities for
-      repeatable data checks and performance diagnostics. Former Apple QA supervisor; CAPM certified. Completed
-      DataCamp's AWS Cloud Practitioner Track.</p>
-
-    <h2>Technical Skills</h2>
-    <ul>
-      <li>Automation: Playwright, TypeScript, JavaScript, Node.js, page objects, fixtures, reusable authentication,
-        end-to-end tests, automated smoke tests</li>
-      <li>Testing and data: Postman API testing, SQL, MySQL, PostgreSQL, Python, Java debugging, regression,
-        integration, functional, exploratory, mobile, cross-browser, UAT, WCAG</li>
-      <li>Delivery and diagnostics: CI/CD release workflows, risk-based test prioritization, Agile/Scrum, test plans and
-        cases, defect triage, Jira, Confluence, Git, GitHub, Chrome DevTools, Fullstory, Core Web Vitals</li>
-      <li>AI and web: GitHub Copilot, Codex in VS Code, MCP configuration, React, HTML, CSS, Angular application testing
-      </li>
-    </ul>
+    <section>
+      <h2>Professional Summary</h2>
+      <p>SDET and QA engineer with 8+ years in dedicated QA roles and 20+ years of web development. Builds Playwright
+        automation in TypeScript and JavaScript and combines exploratory testing with regression coverage, SQL
+        validation,
+        and API testing.
+      </p>
+      <p>Owned weekly release quality for a SaaS platform serving 4,000+ restaurants. Uses GitHub Copilot and Codex to
+        write and refactor test scripts, reviewing output before merge. Develops Python and Node.js utilities for
+        repeatable data checks and performance diagnostics. Former Apple QA supervisor; CAPM certified. Completed
+        DataCamp's AWS Cloud Practitioner Track.</p>
+    </section>
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>Automation: Playwright, TypeScript, JavaScript, Node.js, page objects, fixtures, reusable authentication,
+          end-to-end tests, automated smoke tests</li>
+        <li>Testing and data: Postman API testing, SQL, MySQL, PostgreSQL, Python, Java debugging, regression,
+          integration, functional, exploratory, mobile, cross-browser, UAT, WCAG</li>
+        <li>Delivery and diagnostics: CI/CD release workflows, risk-based test prioritization, Agile/Scrum, test plans
+          and
+          cases, defect triage, Jira, Confluence, Git, GitHub, Chrome DevTools, Fullstory, Core Web Vitals</li>
+        <li>AI and web: GitHub Copilot, Codex in VS Code, MCP configuration, React, HTML, CSS, Angular application
+          testing
+        </li>
+      </ul>
+    </section>
     <section>
       <h2>Professional Experience</h2>
 
@@ -209,9 +248,10 @@
   </main>
   <footer>
     <ul>
-      <li><a href="https://linkedin.com/in/alanna-risse-portland" target="_blank">LinkedIn</a></li>
-      <li><a href="https://github.com/alannarisse" target="_blank">GitHub</a></li>
-      <li><a href="https://alannarisse.com">Alannarisse.com</a></li>
+      <li><a href="https://linkedin.com/in/alanna-risse-portland" target="_blank">linkedin.com/in/alanna-risse-portland</a></li>
+      <li><a href="https://github.com/alannarisse" target="_blank">github.com/alannarisse</a></li>
+      <li><a href="https://portfolio.alannarisse.com">portfolio.alannarisse.com</a></li>
+      <li><a href="https://alannarisse.com/resume/">alannarisse.com/resume/</a></li>
     </ul>
   </footer>
 

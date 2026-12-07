@@ -75,6 +75,12 @@ p {
   margin-top: 0.6em;
 }
 
+.icon-fa {
+  display: inline-block;
+  height: 18px;
+  margin-bottom: -2px;
+}
+
 section,
 header,
 footer ul {
@@ -83,6 +89,22 @@ footer ul {
 
 section {
   padding-bottom: 4em;
+}
+
+.visit-portfolio {
+  border: 1px solid black;
+  max-height: 300px;
+}
+
+.visit-box {
+  cursor: pointer;
+}
+
+
+figcaption p {
+  text-align: right;
+  font-size: 1.3rem;
+  margin: .9rem 0 .6rem 0;
 }
 
 section.tunnel-section {
@@ -549,6 +571,10 @@ svg {
 
   .sect-head {
     margin: 0;
+  }
+
+  .visit-box p {
+    text-align: center;
   }
 
   .nice-things .testimonial {
