@@ -9,20 +9,16 @@
 		content="Alanna Risse - Quality Assurance, Automation, AI, Educator, UX/UI Design, Web Developer, Artist">
 	<meta property="og:description"
 		content="Senior Quality Assurance Engineer, Saas, App and Web Development, in Portland Oregon, San Francisco, and Remote.">
-	<meta property="og:image" content="http://alannarisse.com/assets/banners/soc-banner.png">
-	<meta property="og:url" content="http://alannarisse.com">
+	<meta property="og:image" content="https://alannarisse.com/assets/banners/soc-banner.png">
+	<meta property="og:url" content="https://alannarisse.com">
 	<meta property="og:site_name" content="Alanna Risse">
-	<meta name=”robots” content=”index, follow”>
-	<meta http-equiv=”Content-Language” content=”en-us”>
-	<meta name=”geo.region” content=”US-OR”>
-	<meta name=”geo.placename” content=Portland>
-	<meta name=”geo.position” 45.517712; -122.683559”>
-	<meta name=”copyright” content=”© 2026 Alanna Risse”>
-	<link rel=”canonical” href=”https://alannarisse.com/”>
+	<meta name="robots" content="index, follow">
+	<meta name="description"
+		content="Alanna Risse: quality assurance, test automation, web development, teaching, and art in Portland, Oregon.">
+	<link rel="canonical" href="https://alannarisse.com/">
 	<link href="https://fonts.googleapis.com/css?family=Lato|Oswald:400,600" rel="stylesheet">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 	<link rel="stylesheet" type="text/css" href="css/meyer_reset.css">
-	<link rel="stylesheet" href="vendor/lightbox2/css/lightbox.min.css">
 	<link rel="stylesheet" type="text/css" href="css/style.css">
 	<link rel="shortcut icon" href="/favicon.ico">
 	<link href="assets/fontawesome/css/fontawesome.css" rel="stylesheet" />
@@ -30,68 +26,83 @@
 </head>
 
 <body class="home">
-	<nav class="topnav" id="myTopnav">
-		<a href="https://alannarisse.com/index.html" class="active logotype" alt="AR"><img
+	<span id="new-tab-note" class="visually-hidden">Opens in a new tab</span>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+	<nav class="topnav" id="myTopnav" aria-label="Main navigation">
+		<a href="https://alannarisse.com/index.html" class="active logotype"><img width="120" height="99"
 				src="/assets/icons/ar-logotype.png" alt="Alanna Risse" /></a>
-		<span class="marleft">&nbsp;</span>
-		<a href="http://portfolio.alannarisse.com/">Work Portfolio <img
-				src="assets/icons/share-from-square-regular-full.svg" class="icon-fa"></a>
+		<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-links" aria-label="Menu"><span
+				class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></span></button>
+		<div class="nav-links" id="primary-links">
+			<a href="http://portfolio.alannarisse.com/">Work Portfolio <img
+					src="assets/icons/share-from-square-regular-full.svg" class="icon-fa" alt=""></a>
 
-		<a href="#development">Development</a>
-		<a href="#teaching">Teaching</a>
+			<a href="#development">Development</a>
+			<a href="#teaching">Teaching</a>
 
-		<a href="#projects">Personal Web Projects</a>
-		<a href="#writing">Writing</a>
-		<a href="#art">Art</a>
+			<a href="#projects">Personal Web Projects</a>
+			<a href="#writing">Writing</a>
+			<a href="#art">Art</a>
 
-		<a href="http://alannarisse.com/blog/" target="_blank">Blog <img
-				src="assets/icons/share-from-square-regular-full.svg" class="icon-fa"></a>
+			<a href="http://alannarisse.com/blog/" target="_blank" aria-describedby="new-tab-note">Blog <img
+					src="assets/icons/share-from-square-regular-full.svg" class="icon-fa" alt=""></a>
+		</div>
 	</nav>
 	<header>
 		<div class="me">
-			<img src="assets/photos/me-bananaphone.png" alt="Photo of Alanna Risse with one of her sculptures" />
+			<img width="800" height="800" src="assets/photos/me-bananaphone.png"
+				alt="Photo of Alanna Risse with one of her sculptures" />
 			<div class="visit-box">
 
 				<figure>
 					<figcaption>
-						<p><a href="https://portfolio.alannarisse.com" target="_blank">Visit my Work Portfolio:</a></p>
+						<p><a href="https://portfolio.alannarisse.com" target="_blank" aria-describedby="new-tab-note">Visit my Work
+								Portfolio:</a></p>
 					</figcaption>
-					<a href="https://portfolio.alannarisse.com" target="_blank"><img src="assets/thumbs/portfolio-thumb.png"
-							class="visit-portfolio" alt="Alanna Risse Work Portfolio"></a>
+					<a href="https://portfolio.alannarisse.com" target="_blank" aria-describedby="new-tab-note"><img width="1200"
+							height="608" src="assets/thumbs/portfolio-thumb.png" class="visit-portfolio"
+							alt="Alanna Risse Work Portfolio"></a>
 
 				</figure>
 			</div>
 		</div>
 		<div class="name">
 			<h1>Hi, I'm Alanna Risse</h1>
-			<h2>I'm looking for my next adventure as a Senior Quality Assurance Engineer or Frontend Developer. I bring a
+			<p class="intro-copy">I'm looking for my next adventure as a Senior Quality Assurance Engineer or Frontend
+				Developer. I bring a
 				developer's eye for how things break, a designer's eye for how people use them, and a teacher's knack for
-				explaining both.</h2>
-			<h4>Some of the things I bring to the table:</h2>
-				<ul>
-					<li>Quality Assurance and Test Automation Engineer — manual and automated testing, release management,
-						AI-assisted test workflows (Playwright)
-					</li>
-					<li>Web Developer — JavaScript, React, accessibility, UX-minded UI work</li>
-					<li>Technical Project Manager — backed by the PMI CAPM and Google PM certificates</li>
-				</ul>
-				<h2>Visit my <a href="https://www.linkedin.com/in/alanna-risse-portland/" target="_blank">LinkedIn Profile</a>
-					and <a href="/resume/" target="_blank">printable resume</a>.
-				</h2>
+				explaining both.</p>
+			<p class="intro-label">Some of the things I bring to the table:</p>
+			<ul>
+				<li>Quality Assurance and Test Automation Engineer — manual and automated testing, release management,
+					AI-assisted test workflows (Playwright)
+				</li>
+				<li>Web Developer — JavaScript, React, accessibility, UX-minded UI work</li>
+				<li>Technical Project Manager — backed by the PMI CAPM and Google PM certificates</li>
+			</ul>
+			<p class="intro-copy">Visit my <a href="https://www.linkedin.com/in/alanna-risse-portland/" target="_blank"
+					aria-describedby="new-tab-note">LinkedIn Profile</a>
+				and <a href="/resume/" target="_blank" aria-describedby="new-tab-note">printable resume</a>.
+			</p>
 
 		</div>
 	</header>
-	<img src="assets/layout/black000.svg" class="wave">
-	<main role="main">
+	<img src="assets/layout/black000.svg" class="wave" alt="">
+	<main id="main-content" tabindex="-1">
 		<!-- Start Web Development -->
 		<section class="grid web-section" id="development">
-			<aside class="overlay no-opac" id="plusplus-content" aria-hidden="true" inert>
+			<div class="sect-head">
+				<h2>Development Work</h2>
+				<p>Web Development, Quality Assurance, Web Design, Consulting</p>
+			</div>
+			<aside class="overlay no-opac" id="plusplus-content" role="dialog" aria-labelledby="plusplus-content-title"
+				tabindex="-1" aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for PlusPlus.co</h4>
+				<h3 id="plusplus-content-title">Web Developer for PlusPlus.co</h3>
 				<p>Founded in 2017 by the team who created Twitter University, PlusPlus powers team enablement for enterprise
 					companies
 					such as Shopify, Airbnb, LinkedIn, and Salesforce.</p>
-				<h5>My Role as a Web Developer, Consultant</h5>
+				<h4>My Role as a Web Developer, Consultant</h4>
 				<ul>
 					<li>Developed a custom WordPress theme to bring PlusPlus's agency-led brand redesign to life, creating a
 						clean, maintainable website without complex page-builder plugins.</li>
@@ -104,11 +115,12 @@
 					<li>Desktop and mobile accessible.</li>
 					<li>Stack, integration, and Hosting: Wordpress, ACF, SASS, mySQL, Hubspot, Pantheon</li>
 				</ul>
-				<p>Visit <a href="https://plusplus.co/" target="_blank">PlusPlus.co</a></p>
+				<p>Visit <a href="https://plusplus.co/" target="_blank" aria-describedby="new-tab-note">PlusPlus.co</a></p>
 			</aside>
-			<aside class="overlay no-opac" id="bizblocks-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="bizblocks-content" role="dialog" aria-labelledby="bizblocks-content-title"
+				tabindex="-1" aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for BusinessBlocks</h4>
+				<h3 id="bizblocks-content-title">Web Developer for BusinessBlocks</h3>
 				<p>BusinessBlocks was ready to move to the next stage of their products. I researched potential stacks, screened
 					and interviewed engineers for full-time employment, and standardized development processes. Introduced the
 					development team to Agile methodologies. incorporated daily stand-ups and moved to two-week sprints for
@@ -117,11 +129,14 @@
 					transition from a WordPress site to a Django/Python site.Technologies and services: WordPress, Django/Python,
 					grunt.js, Sass, Docker, AWS Route 53, S3, EC2, WP Engine, Heroku.</p>
 			</aside>
-			<aside class="overlay no-opac" id="qadium-content" aria-hidden="true" inert>
-				<h4>Web Developer for Qadium</h4>
+			<aside class="overlay no-opac" id="qadium-content" role="dialog" aria-labelledby="qadium-content-title"
+				tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="qadium-content-title">Web Developer for Qadium</h3>
 				<p>Qadium Inc. was a cybersecurity and internet-intelligence startup founded in 2012 by former CIA analyst Tim
 					Junio and
-					Matt Kraning. Qadium is now <a href="https://expanse.co" target="_blank">Expanse.co</a>.</p>
+					Matt Kraning. Qadium is now <a href="https://expanse.co" target="_blank"
+						aria-describedby="new-tab-note">Expanse.co</a>.</p>
 				<p>Qadium's tech challenge was that their marketing website was connected to their product lifecycles — being
 					dependent on the applications sprint cycles, the marketing team was unable to release timely materials with
 					quick turn-around. The app development team was also swamped and unable to meet their requests. I was brought
@@ -132,9 +147,10 @@
 					in-depth development and release processes so they could continue to support the site independently from the
 					app dev team.</p>
 			</aside>
-			<aside class="overlay no-opac" id="westelm-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="westelm-content" role="dialog" aria-labelledby="westelm-content-title"
+				tabindex="-1" aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Presentation Layer Developer for West Elm</h4>
+				<h3 id="westelm-content-title">Presentation Layer Developer for West Elm</h3>
 				<p>Responsible for updating and expanding presentation layer of west elm website. Worked closely with Java
 					developers, quality assurance team, creative team, product manager and project manager located throughout the
 					United States through conference calls, IM, and email. Created and managed marketing campaigns using Omniture
@@ -142,17 +158,19 @@
 					section templates. Ensured browser compatibility. Conducted A/B testing and Heat Map tests for usability
 					improvements and customer retention. Technologies: Freemarker, IBM Websphere, CVS, JSP, Dojo, Maven.</p>
 			</aside>
-			<aside class="overlay no-opac" id="gman-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="gman-content" role="dialog" aria-labelledby="gman-content-title" tabindex="-1"
+				aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for Global Mediterranean Action Network</h4>
-				<p>Content</p>
+				<h3 id="gman-content-title">Web Developer for Global Mediterranean Action Network</h3>
+				<p>Mediterranean Action Network for Nature Conservancy Web Development</p>
 			</aside>
-			<aside class="overlay no-opac" id="timbuk2-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="timbuk2-content" role="dialog" aria-labelledby="timbuk2-content-title"
+				tabindex="-1" aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for Timbuk2 Designs</h4>
+				<h3 id="timbuk2-content-title">Web Developer for Timbuk2 Designs</h3>
 				<p>Our three-person development team architected the multi-tiered redesign of the Timbuk2 e-commerce website. I
 					was integral to all aspects of the site from design to development with an emphasis on the Front End and
-					database connectivity.
+					database connectivity.</p>
 				<ul>
 					<li>Created content, photos, and graphics. Created color overlays for bag photos using Photoshop. </li>
 					<li>Chopped and created graphics in Photoshop and Illustrator. </li>
@@ -162,24 +180,26 @@
 						PostgreSQL database. Environment: Linux Red Hat Development box. </li>
 					<li>Developed mainly on my Mac using BBedit and Samba, and the Mac Terminal.</li>
 				</ul>
-				</p>
 			</aside>
-			<aside class="overlay no-opac" id="hob-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="hob-content" role="dialog" aria-labelledby="hob-content-title" tabindex="-1"
+				aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for House of Bagels Redesign</h4>
+				<h3 id="hob-content-title">Web Developer for House of Bagels Redesign</h3>
 				<p>House of Bagels, a San Francisco chain, was celebrating it's 50th anniversary with a fun, colorful website
 					with motion graphics,an image carousel, merchandise, and content updates. I created a custom wordpress
 					template from layered photoshop designs. Moving the site to Wordpress allowed the owners of HOB the ability to
 					change and update content whenever they wanted. I focused heavily on accessibility and SEO.</p>
 			</aside>
-			<aside class="overlay no-opac" id="ceti-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="ceti-content" role="dialog" aria-labelledby="ceti-content-title" tabindex="-1"
+				aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for CETI</h4>
-				<p>Content</p>
+				<h3 id="ceti-content-title">Web Developer for CETI</h3>
+				<p>CETI Portland Web Development and Marketing</p>
 			</aside>
-			<aside class="overlay no-opac" id="jolene-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="jolene-content" role="dialog" aria-labelledby="jolene-content-title"
+				tabindex="-1" aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Webflow Developer for Jolene</h4>
+				<h3 id="jolene-content-title">Webflow Developer for Jolene</h3>
 				<p>I've helped Jolene transform her website twice in the past decade. I first helped Jolene update her simple
 					website into a modern design in a custom Wordpress Template. Years later, she contracted someone to redesign
 					her site and move it to Webflow. It was in good shape but needed better mobile support and needed quite a bit
@@ -187,101 +207,110 @@
 				</p>
 				<p>I also improved her local SEO and created a postcard campaign for her to drum up local business.</p>
 			</aside>
-			<aside class="overlay no-opac" id="anna-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="anna-content" role="dialog" aria-labelledby="anna-content-title" tabindex="-1"
+				aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Developer for Anna Fidler</h4>
+				<h3 id="anna-content-title">Web Developer for Anna Fidler</h3>
 				<p>Anna Fidler is a Pacific Northwest Artist. I adopted support for Anna Fidler's website in 2014 as a wordpress
 					website. I've maintained and updated her site ever since. It is currently hosted on Squarespace. I maintain
 					all content updates, image optimization, and web development.</p>
 			</aside>
-			<aside class="overlay no-opac" id="jj-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="jj-content" role="dialog" aria-labelledby="jj-content-title" tabindex="-1"
+				aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Design and Developer for JJ Wiesler</h4>
-				<p>Content</p>
+				<h3 id="jj-content-title">Web Design and Developer for JJ Wiesler</h3>
+				<p>JJ Wiesler Website Design</p>
 			</aside>
-			<aside class="overlay no-opac" id="button-content" aria-hidden="true" inert>
+			<aside class="overlay no-opac" id="button-content" role="dialog" aria-labelledby="button-content-title"
+				tabindex="-1" aria-hidden="true" inert>
 				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Web Design and Developer for Button Consignment</h4>
-				<p>Content</p>
+				<h3 id="button-content-title">Web Design and Developer for Button Consignment</h3>
+				<p>Button Consignment Website and Print Design</p>
 			</aside>
-			<div class="sect-head">
-				<h2>Development Work</h2>
-				<p>Web Development, Quality Assurance, Web Design, Consulting</p>
-			</div>
+
 			<div>
 				<a href="#qadium-content" id="qadium-trigger" data-aside="qadium-content" aria-controls="qadium-content"
-					aria-expanded="false"><img src="assets/design/qadium-screen-short-sm.png" alt="qadium.com" /></a>
-				<p><a href="http://plusplus.co" target="_blank">qadium</a> custom Wordpress website using Advanced custom
-					fields. Hosted on Pantheon.</p>
+					aria-expanded="false"><img loading="lazy" width="1200" height="615"
+						src="assets/design/qadium-screen-short-sm.png" alt="qadium.com" /></a>
+				<p>Qadium marketing website development and platform consulting.</p>
 			</div>
 			<div>
 				<a href="#plusplus-content" id="plus-plus-trigger" data-aside="plusplus-content"
-					aria-controls="plusplus-content" aria-expanded="false"><img src="assets/design/plusplus.png"
-						alt="PlusPlus.co" /></a>
-				<p><a href="http://plusplus.co" target="_blank">PlusPlus.co</a> custom Wordpress website using Advanced custom
+					aria-controls="plusplus-content" aria-expanded="false"><img loading="lazy" width="937" height="780"
+						src="assets/design/plusplus.png" alt="PlusPlus.co" /></a>
+				<p><a href="http://plusplus.co" target="_blank" aria-describedby="new-tab-note">PlusPlus.co</a> custom Wordpress
+					website using Advanced custom
 					fields. Hosted on Pantheon.</p>
 			</div>
 			<div>
 				<a href="#bizblocks-content" data-aside="bizblocks-content" aria-controls="bizblocks-content"
-					aria-expanded="false"><img src="assets/design/businessblocks.png"
+					aria-expanded="false"><img loading="lazy" width="614" height="605" src="assets/design/businessblocks.png"
 						alt="BusinessBlocks, Now an Amtrust Company" /></a>
 				<p>BusinessBlocks.com Education and support for small business owner. Django, MySql, hosted on AWS.
 					BusinessBlocks was Acquired by Amtrust.</p>
 			</div>
 			<div>
 				<a href="#westelm-content" data-aside="westelm-content" aria-controls="westelm-content"
-					aria-expanded="false"><img src="assets/design/westelmredesign.png"
+					aria-expanded="false"><img loading="lazy" width="1033" height="950" src="assets/design/westelmredesign.png"
 						alt="West Elm Design Front-End Web Development" /></a>
-				<p><a href="https://westelm.com" target="_blank">West Elm</a>. Main developer for West Elm website from 2008
+				<p><a href="https://westelm.com" target="_blank" aria-describedby="new-tab-note">West Elm</a>. Main developer
+					for West Elm website from 2008
 					through 2010. Moved site from Websphere to JSP-based site. WCAG 2.0 AA status. Launched sales, ran A/B
 					testing, monitored traffic and sales analytics.</p>
 			</div>
 
 			<div>
 				<a href="#gman-content" data-aside="gman-content" aria-controls="gman-content" aria-expanded="false"><img
-						src="assets/design/mednetworkdataViz_veg.jpg"
+						loading="lazy" width="903" height="1012" src="assets/design/mednetworkdataViz_veg.jpg"
 						alt="Mediterranean Action Network for Nature Conservancy" /></a>
 				<p>Mediterranean Action Network for Nature Conservancy Web Development</p>
 			</div>
 			<div>
 				<a href="#timbuk2-content" data-aside="timbuk2-content" aria-controls="timbuk2-content"
-					aria-expanded="false"><img src="assets/design/timbuk2.png" alt="Timbuk2 Messenger Bags Web Development" /></a>
+					aria-expanded="false"><img loading="lazy" width="753" height="594" src="assets/design/timbuk2.png"
+						alt="Timbuk2 Messenger Bags Web Development" /></a>
 				<p>Timbuk2 Messenger Bags Web Development</p>
 			</div>
 			<div>
 				<a href="#hob-content" data-aside="hob-content" aria-controls="hob-content" aria-expanded="false"><img
-						src="assets/design/hob_final_screen2.png" alt="House of Bagels Wordpress Web Development" /></a>
+						loading="lazy" width="1446" height="944" src="assets/design/hob_final_screen2.png"
+						alt="House of Bagels Wordpress Web Development" /></a>
 				<p>House of Bagels Wordpress Web Development</p>
 			</div>
 
 
 			<div>
 				<a href="#ceti-content" data-aside="ceti-content" aria-controls="ceti-content" aria-expanded="false"><img
-						src="assets/design/ceti-institute.png" alt="CETI Portland" /></a>
+						loading="lazy" width="1393" height="957" src="assets/design/ceti-institute.png" alt="CETI Portland" /></a>
 				<p>CETI Portland Web Development and Marketing</p>
 			</div>
 			<div>
 				<a href="#jolene-content" data-aside="jolene-content" aria-controls="jolene-content" aria-expanded="false"><img
-						src="assets/design/alignment-therapy-screen.png" alt="Alignment Therapy PDX" /></a>
+						loading="lazy" width="800" height="413" src="assets/design/alignment-therapy-screen.png"
+						alt="Alignment Therapy PDX" /></a>
 
-				<p><a href="https://alignmenttherapypdx.com" target="_blank">Alignment Therapy PDX</a> Website improvements and
+				<p><a href="https://alignmenttherapypdx.com" target="_blank" aria-describedby="new-tab-note">Alignment Therapy
+						PDX</a> Website improvements and
 					maintenance, Local business SEO, branding and marketing, lead generation, Website hosted on Webflow.</p>
 			</div>
 			<div>
 				<a href="#anna-content" data-aside="anna-content" aria-controls="anna-content" aria-expanded="false"><img
-						src="assets/design/annafidler-sq.png" alt="Anna Fidler" /></a>
+						loading="lazy" width="2814" height="1584" src="assets/design/annafidler-sq.png" alt="Anna Fidler" /></a>
 
-				<p><a href="https://annafidler.com" target="_blank">Anna Fidler</a> artist website. Designed and maintained Anna
+				<p><a href="https://annafidler.com" target="_blank" aria-describedby="new-tab-note">Anna Fidler</a> artist
+					website. Designed and maintained Anna
 					Fidler's website since 2013. Hosted in Squarespace.</p>
 			</div>
 			<div>
 				<a href="#jj-content" data-aside="jj-content" aria-controls="jj-content" aria-expanded="false"><img
-						src="assets/design/jjwiesler.jpg" alt="JJ Wiesler Website Design" /></a>
+						loading="lazy" width="785" height="891" src="assets/design/jjwiesler.jpg"
+						alt="JJ Wiesler Website Design" /></a>
 				<p>JJ Wiesler Website Design</p>
 			</div>
 			<div>
 				<a href="#button-content" data-aside="button-content" aria-controls="button-content" aria-expanded="false"><img
-						src="assets/design/button1.jpg" alt="Button Consignment Website Design" /></a>
+						loading="lazy" width="1087" height="1452" src="assets/design/button1.jpg"
+						alt="Button Consignment Website Design" /></a>
 				<p>Button Consignment Website and Print Design</p>
 			</div>
 
@@ -301,7 +330,7 @@
 						</article>
 					</div> -->
 		</section>
-		<img src="assets/layout/greyc7c7c7.svg" class="wave" alt="black and grey wave">
+		<img loading="lazy" src="assets/layout/greyc7c7c7.svg" class="wave" alt="">
 
 		<!-- End Web Development -->
 		<section class="nice-things">
@@ -309,97 +338,127 @@
 				<h2>Nice Things People Have Said</h2>
 				<p class="words"></p>
 				<p class="person"></p>
+				<div class="testimonial-controls">
+					<button type="button" id="previous-testimonial" aria-label="Previous testimonial" hidden>&lt;&lt;</button>
+					<button type="button" id="next-testimonial" aria-label="Next testimonial" hidden>&gt;&gt;</button>
+				</div>
 			</div>
 		</section>
-		<img src="assets/layout/grey-to-green.svg" class="wave" alt="blue wave">
+		<img loading="lazy" src="assets/layout/grey-to-green.svg" class="wave" alt="">
 		<section class="grid design-section" id="projects">
-			<aside class="overlay no-opac" id="sendaboop-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Send a Boop</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="quote-keeper-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Quote Keeper</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="dmv-practice-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>DMV Practice Quiz</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="wine-finder-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Wine Finder</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="verge-store-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Verge Online Store</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="scrumptious-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Scrumptious!</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="psu-interactive-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>PSU Interactive Media</h4>
-				<p>Content coming soon.</p>
-			</aside>
-			<aside class="overlay no-opac" id="verge-pdx-content" aria-hidden="true" inert>
-				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
-				<h4>Verge PDX</h4>
-				<p>Content coming soon.</p>
-			</aside>
 			<div class="sect-head">
 				<h2>Personal Website Projects</h2>
 				<p>Angular, React, Expo, Node.js, Javascript, Typescript</p>
 			</div>
+			<aside class="overlay no-opac" id="sendaboop-content" role="dialog" aria-labelledby="sendaboop-content-title"
+				tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="sendaboop-content-title">Send a Boop</h3>
+				<p><a href="https://sendaboop.app" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">Send a Boop</a></p>
+			</aside>
+			<aside class="overlay no-opac" id="quote-keeper-content" role="dialog"
+				aria-labelledby="quote-keeper-content-title" tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="quote-keeper-content-title">Quote Keeper</h3>
+				<p><a href="https://quote-keeper.com/" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">Quote Keeper</a></p>
+			</aside>
+			<aside class="overlay no-opac" id="dmv-practice-content" role="dialog"
+				aria-labelledby="dmv-practice-content-title" tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="dmv-practice-content-title">DMV Practice Quiz</h3>
+				<p><a href="https://alannarisse.github.io/quizzes/dmv-practice/" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">DMV
+						Practice Quiz</a></p>
+			</aside>
+			<aside class="overlay no-opac" id="wine-finder-content" role="dialog" aria-labelledby="wine-finder-content-title"
+				tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="wine-finder-content-title">Wine Finder</h3>
+				<p><a href="http://wine-finder-app.vercel.app/" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">Wine Finder</a></p>
+			</aside>
+			<aside class="overlay no-opac" id="verge-store-content" role="dialog" aria-labelledby="verge-store-content-title"
+				tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="verge-store-content-title">Verge Online Store</h3>
+				<p>Hand coded e-commerce site</p>
+			</aside>
+			<aside class="overlay no-opac" id="scrumptious-content" role="dialog" aria-labelledby="scrumptious-content-title"
+				tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="scrumptious-content-title">Scrumptious!</h3>
+				<p>Hand coded recipe app that uses a free api.</p>
+			</aside>
+			<aside class="overlay no-opac" id="psu-interactive-content" role="dialog"
+				aria-labelledby="psu-interactive-content-title" tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="psu-interactive-content-title">PSU Interactive Media</h3>
+				<p><a href="https://psuinteractivemedia.com">PSU Interactive Media</a> website. Support for my students in the
+					PSU Graphic Design program.</p>
+			</aside>
+			<aside class="overlay no-opac" id="verge-pdx-content" role="dialog" aria-labelledby="verge-pdx-content-title"
+				tabindex="-1" aria-hidden="true" inert>
+				<button type="button" class="aside-close" aria-label="Close project details">&times;</button>
+				<h3 id="verge-pdx-content-title">Verge PDX</h3>
+				<p>Verge PDX Art Curation in Portland Oregon. Branding, Marketing, Design and Development</p>
+			</aside>
+
 
 			<div><a href="#sendaboop-content" data-aside="sendaboop-content" aria-controls="sendaboop-content"
-					aria-expanded="false"><img src="assets/thumbs/sendaboop.png" alt="Send a Boop"></a>
-				<p><a href="https://sendaboop.app" target="_blank" rel="noopener noreferrer">Send a Boop</a></p>
+					aria-expanded="false"><img loading="lazy" width="799" height="891" src="assets/thumbs/sendaboop.png"
+						alt="Send a Boop"></a>
+				<p><a href="https://sendaboop.app" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">Send a Boop</a></p>
 				<p>Expo/React/mySQL app hosted on Vercel/Railway. Created with the aid of Claude and Figma Make.</p>
 			</div>
 			<div><a href="#quote-keeper-content" data-aside="quote-keeper-content" aria-controls="quote-keeper-content"
-					aria-expanded="false"><img src="assets/thumbs/quote-keeper.png" alt="quote keeper"></a>
-				<p><a href="https://quote-keeper.com/" target="_blank" rel="noopener noreferrer">Quote Keeper</a></p>
+					aria-expanded="false"><img loading="lazy" width="800" height="679" src="assets/thumbs/quote-keeper.png"
+						alt="quote keeper"></a>
+				<p><a href="https://quote-keeper.com/" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">Quote Keeper</a></p>
 				<p>Angular/mySQL app hosted on vercel/railway. Created with the aid of codex.</p>
 			</div>
 			<div><a href="#dmv-practice-content" data-aside="dmv-practice-content" aria-controls="dmv-practice-content"
-					aria-expanded="false"><img src="assets/thumbs/dmv-practice-quiz.png" alt="DMV Practice Quiz"></a>
-				<p><a href="https://alannarisse.github.io/quizzes/dmv-practice/" target="_blank" rel="noopener noreferrer">DMV
+					aria-expanded="false"><img loading="lazy" width="800" height="956" src="assets/thumbs/dmv-practice-quiz.png"
+						alt="DMV Practice Quiz"></a>
+				<p><a href="https://alannarisse.github.io/quizzes/dmv-practice/" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">DMV
 						Practice Quiz</a></p>
 				<p>Vanilla Javascript app hosted on github pages. Mostly hand spun, though Claude helped with expanding it.</p>
 			</div>
 			<div><a href="#wine-finder-content" data-aside="wine-finder-content" aria-controls="wine-finder-content"
-					aria-expanded="false"><img src="assets/thumbs/wine-finder.png" alt="wine finder"></a>
-				<p><a href="http://wine-finder-app.vercel.app/" target="_blank" rel="noopener noreferrer">Wine Finder</a></p>
+					aria-expanded="false"><img loading="lazy" width="800" height="934" src="assets/thumbs/wine-finder.png"
+						alt="wine finder"></a>
+				<p><a href="http://wine-finder-app.vercel.app/" target="_blank" rel="noopener noreferrer"
+						aria-describedby="new-tab-note">Wine Finder</a></p>
 				<p>Wine Finder app with the aid of Claude.</p>
 			</div>
 			<div>
 				<a href="#verge-store-content" data-aside="verge-store-content" aria-controls="verge-store-content"
-					aria-expanded="false"><img src="assets/design/verge-app-rect-next-ecom.png"
-						alt="Online store build in Next.js" /></a>
+					aria-expanded="false"><img loading="lazy" width="2840" height="1420"
+						src="assets/design/verge-app-rect-next-ecom.png" alt="Online store build in Next.js" /></a>
 				<p>Hand coded e-commerce site</p>
 
-				<p><a href="https://next-ecom-bay.vercel.app/" target="_blank">Verge Online Store</a>. Online art store build in
+				<p><a href="https://next-ecom-bay.vercel.app/" target="_blank" aria-describedby="new-tab-note">Verge Online
+						Store</a>. Online art store build in
 					React, Next, and using Stripe payment system.</p>
 			</div>
 			<div>
 				<a href="#scrumptious-content" data-aside="scrumptious-content" aria-controls="scrumptious-content"
-					aria-expanded="false"><img src="assets/design/yumyum-vuejs-api-app.png"
-						alt="Recipe app using a Free API" /></a>
+					aria-expanded="false"><img loading="lazy" width="3002" height="1640"
+						src="assets/design/yumyum-vuejs-api-app.png" alt="Recipe app using a Free API" /></a>
 				<p>Hand coded recipe app that uses a free api.</p>
 
-				<p><a href="https://scrumptiousmeals.netlify.app/" target="_blank">Scrumptious!</a> Recipe App built in
+				<p><a href="https://scrumptiousmeals.netlify.app/" target="_blank"
+						aria-describedby="new-tab-note">Scrumptious!</a> Recipe App built in
 					Vue.js and vite. Hosted on Netlify.</p>
 			</div>
 			<div>
 				<a href="#psu-interactive-content" data-aside="psu-interactive-content" aria-controls="psu-interactive-content"
-					aria-expanded="false"><img src="assets/design/psuinteractive-website.png"
+					aria-expanded="false"><img loading="lazy" width="2412" height="1706"
+						src="assets/design/psuinteractive-website.png"
 						alt="My website for my students in the Portland State University Graphic Design Program" /></a>
 
 				<p><a href="https://psuinteractivemedia.com">PSU Interactive Media</a> website. Support for my students in the
@@ -407,12 +466,12 @@
 			</div>
 			<div>
 				<a href="#verge-pdx-content" data-aside="verge-pdx-content" aria-controls="verge-pdx-content"
-					aria-expanded="false"><img src="assets/design/verge-short.png"
+					aria-expanded="false"><img loading="lazy" width="1203" height="812" src="assets/design/verge-short.png"
 						alt="Verge PDX Art Curation in Portland Oregon" /></a>
 				<p>Verge PDX Art Curation in Portland Oregon. Branding, Marketing, Design and Development</p>
 			</div>
 		</section>
-		<img src="assets/layout/green-to-blue.svg" class="wave" alt="grey to blue wave">
+		<img loading="lazy" src="assets/layout/green-to-blue.svg" class="wave" alt="">
 
 		<section class="teach-section" id="teaching">
 			<h2 class="sect-head">Student Reel</h2>
@@ -420,38 +479,46 @@
 			</p>
 			<div style="width:100%;margin:auto;padding:45% 0 0 0;position:relative;"><iframe
 					src="https://player.vimeo.com/video/792109301?h=d8ecd30e0d&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
-					frameborder="0" allow="autoplay; fullscreen; picture-in-picture"
-					style="position:absolute;top:0;left:0;width:100%;height:100%;" title="student-workv1.mp4"></iframe></div>
+					allow="autoplay; fullscreen; picture-in-picture"
+					style="position:absolute;top:0;left:0;width:100%;height:100%;"
+					title="Portland State University interaction design student reel" loading="lazy"></iframe></div>
 			<script src="https://player.vimeo.com/api/player.js"></script>
 		</section>
 
-		<img src="assets/layout/greend0ce83.svg" class="wave" alt="blue wave">
+		<img loading="lazy" src="assets/layout/greend0ce83.svg" class="wave" alt="">
 		<section class="grid design-section" id="design">
 			<h2 class="sect-head">Illustration and Design</h2>
 			<div>
-				<img src="assets/thumbs/forkmyrepo-th.png">
+				<img loading="lazy" width="800" height="617" src="assets/thumbs/forkmyrepo-th.png" alt="Fork My Repo design">
 			</div>
-			<div><img src="assets/design/red-fox-holiday-2024-poster-small.png"
+			<div><img loading="lazy" width="1575" height="2205" src="assets/design/red-fox-holiday-2024-poster-small.png"
 					alt="Red Fox Bar Holiday Market Poster Design" /></div>
-			<div><img src="assets/design/mushroom-magnet-package.png" alt="Mushroom Magnet Packaging" />Mushroom Magnet
+			<div><img loading="lazy" width="692" height="980" src="assets/design/mushroom-magnet-package.png"
+					alt="Mushroom Magnet Packaging" />Mushroom Magnet
 				Packaging Design</div>
-			<div><img src="assets/design/bird-magnet-package.png" alt="Oregon Bird Magnet Packaging" />Oregon Bird Magnet
+			<div><img loading="lazy" width="700" height="940" src="assets/design/bird-magnet-package.png"
+					alt="Oregon Bird Magnet Packaging" />Oregon Bird Magnet
 				Packaging Design</div>
 
 			<div><a class="procreate-image-link" data-title="Racoon" href="assets/design/racoon-pro.png"
-					data-lightbox="procreate-set"><img src="assets/design/racoon-pro.png" alt="Racoon in Procreate" /></a></div>
+					data-lightbox="procreate-set"><img loading="lazy" width="828" height="601" src="assets/design/racoon-pro.png"
+						alt="Racoon in Procreate" /></a></div>
 			<div style="display:none;">
 				<div><a class="procreate-image-link" data-title="Canyon Wren" href="assets/design/canyon-wren.png"
-						data-lightbox="procreate-set"><img src="assets/design/canyon-wren.png" alt="Canyon Wren" /></a></div>
+						data-lightbox="procreate-set"><img loading="lazy" width="2188" height="1668"
+							src="assets/design/canyon-wren.png" alt="Canyon Wren" /></a></div>
 				<div><a class="procreate-image-link" data-title="Varied Thrush" href="assets/design/varied-thrush.png"
-						data-lightbox="procreate-set"><img src="assets/design/varied-thrush.png" alt="" /></a></div>
+						data-lightbox="procreate-set"><img loading="lazy" width="1729" height="1370"
+							src="assets/design/varied-thrush.png" alt="Varied Thrush" /></a></div>
 				<div><a class="procreate-image-link" data-title="Sparrow" href="assets/design/aong-sparrow.png"
-						data-lightbox="procreate-set"><img src="assets/design/aong-sparrow.png" alt="" /></a></div>
+						data-lightbox="procreate-set"><img loading="lazy" width="2791" height="2221"
+							src="assets/design/aong-sparrow.png" alt="Sparrow" /></a></div>
 			</div>
-			<div><img src="assets/design/pollard-postcard2.png" alt="Robert Pollard High Kick Riso Design" />Riso Print
+			<div><img loading="lazy" width="1197" height="797" src="assets/design/pollard-postcard2.png"
+					alt="Robert Pollard High Kick Riso Design" />Riso Print
 				Design</div>
 		</section>
-		<img src="assets/layout/white-green.svg" class="wave">
+		<img loading="lazy" src="assets/layout/white-green.svg" class="wave" alt="">
 		<!-- <svg class="diag5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none">
 			<polygon points="100 0 100 10 0 10" fill="#fff" />
 		</svg> -->
@@ -460,149 +527,190 @@
 			<h2 class="sect-head">Art</h2>
 			<div>
 				<a class="vessel-image-link" href="assets/artworks/vessel/spine2.jpg" data-lightbox="vessel-set"
-					data-title="Vessel"><img src="assets/thumbs/art/vessel.png" alt="Vessel Art Series" /></a>
+					data-title="Vessel"><img loading="lazy" width="600" height="600" src="assets/thumbs/art/vessel.png"
+						alt="Vessel Art Series" /></a>
 				<p><a class="vessel-image-link" href="assets/artworks/vessel/spine2.jpg" data-lightbox="vessel-set"
 						data-title="Vessel">Vessel</a></p>
 				<div style="display:none;">
 					<a class="vessel-image-link" href="assets/artworks/vessel/spine3.jpg" data-lightbox="vessel-set"
-						data-title="Spine"><img src="assets/artworks/vessel/spine3.jpg" alt="Spine Sculpture" /></a>
+						data-title="Spine"><img loading="lazy" width="1200" height="1807" src="assets/artworks/vessel/spine3.jpg"
+							alt="Spine Sculpture" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/spine-top.jpg" data-lightbox="vessel-set"
-						data-title="Spine"><img src="assets/artworks/vessel/spine-top.jpg" /></a>
+						data-title="Spine"><img loading="lazy" width="1200" height="797" src="assets/artworks/vessel/spine-top.jpg"
+							alt="Spine" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/sculptures.jpg" data-lightbox="vessel-set"
-						data-title="Spine"><img src="assets/artworks/vessel/sculptures.jpg" /></a>
+						data-title="Spine"><img loading="lazy" width="1200" height="1807"
+							src="assets/artworks/vessel/sculptures.jpg" alt="Spine" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/neurons2.jpg" data-lightbox="vessel-set"
-						data-title="Neurons"><img src="assets/artworks/vessel/neurons2.jpg" /></a>
+						data-title="Neurons"><img loading="lazy" width="1200" height="1582"
+							src="assets/artworks/vessel/neurons2.jpg" alt="Neurons" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/neurons1.jpg" data-lightbox="vessel-set"
-						data-title="Neurons"><img src="assets/artworks/vessel/neurons1.jpg" alt="Neurons Macramé" /></a>
+						data-title="Neurons"><img loading="lazy" width="1200" height="1598"
+							src="assets/artworks/vessel/neurons1.jpg" alt="Neurons Macramé" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/neurons1-close.jpg" data-lightbox="vessel-set"
-						data-title="Neurons"><img src="assets/artworks/vessel/neurons1-close.jpg" /></a>
+						data-title="Neurons"><img loading="lazy" width="1200" height="797"
+							src="assets/artworks/vessel/neurons1-close.jpg" alt="Neurons" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/platelets.jpg" data-lightbox="vessel-set"
-						data-title="Platelets"><img src="assets/artworks/vessel/platelets.jpg"
-							alt="Platelets Macramé Wall Hanging" /></a>
+						data-title="Platelets"><img loading="lazy" width="1200" height="797"
+							src="assets/artworks/vessel/platelets.jpg" alt="Platelets Macramé Wall Hanging" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/platelets2.jpg" data-lightbox="vessel-set"
-						data-title="Platelets"><img src="assets/artworks/vessel/platelets2.jpg" /></a>
+						data-title="Platelets"><img loading="lazy" width="1200" height="1391"
+							src="assets/artworks/vessel/platelets2.jpg" alt="Platelets" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/rib1.jpg" data-lightbox="vessel-set"
-						data-title="Ribs"><img src="assets/artworks/vessel/rib1.jpg" /></a>
+						data-title="Ribs"><img loading="lazy" width="1200" height="797" src="assets/artworks/vessel/rib1.jpg"
+							alt="Ribs" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/rib2.jpg" data-lightbox="vessel-set"
-						data-title="Ribs"><img src="assets/artworks/vessel/rib2.jpg" /></a>
+						data-title="Ribs"><img loading="lazy" width="1200" height="797" src="assets/artworks/vessel/rib2.jpg"
+							alt="Ribs" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/rib3.jpg" data-lightbox="vessel-set"
-						data-title="Ribs"><img src="assets/artworks/vessel/rib3.jpg" /></a>
+						data-title="Ribs"><img loading="lazy" width="1200" height="1807" src="assets/artworks/vessel/rib3.jpg"
+							alt="Ribs" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/mirror3.jpg" data-lightbox="vessel-set"
-						data-title="Mirror Neurons"><img src="assets/artworks/vessel/mirror3.jpg" /></a>
+						data-title="Mirror Neurons"><img loading="lazy" width="1200" height="881"
+							src="assets/artworks/vessel/mirror3.jpg" alt="Mirror Neurons" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/mirror2.jpg" data-lightbox="vessel-set"
-						data-title="Mirror Neurons"><img src="assets/artworks/vessel/mirror2.jpg" /></a>
+						data-title="Mirror Neurons"><img loading="lazy" width="1200" height="1807"
+							src="assets/artworks/vessel/mirror2.jpg" alt="Mirror Neurons" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/mirror1.jpg" data-lightbox="vessel-set"
-						data-title="Mirror Neurons"><img src="assets/artworks/vessel/mirror1.jpg" /></a>
+						data-title="Mirror Neurons"><img loading="lazy" width="1200" height="797"
+							src="assets/artworks/vessel/mirror1.jpg" alt="Mirror Neurons" /></a>
 					<a class="vessel-image-link" href="assets/artworks/vessel/guts1.jpg" data-lightbox="vessel-set"
-						data-title="Guts"><img src="assets/artworks/vessel/guts1.jpg" /></a>
+						data-title="Guts"><img loading="lazy" width="1200" height="1693" src="assets/artworks/vessel/guts1.jpg"
+							alt="Guts" /></a>
 				</div>
 			</div>
 			<div>
 				<a class="despondent-image-link" href="assets/artworks/despondent/willamette-may26-2022-702am_sm.png"
-					data-lightbox="despondent-set" data-title="Don't Repeat Yourself"><img class="despondent-image"
-						src="assets/artworks/despondent/water_th.png" /></a>
+					data-lightbox="despondent-set" data-title="Don't Repeat Yourself"><img loading="lazy" class="despondent-image"
+						width="600" height="600" src="assets/artworks/despondent/water_th.png"
+						alt="Don&#x27;t Repeat Yourself" /></a>
 
 				<p><a class="despondent-image-link" href="assets/artworks/despondent/arisse-01-d-r-y.jpg"
 						data-lightbox="despondent-set">Despondent</a></p>
 				<div style="display:none;">
 					<a class="despondent-image-link" href="assets/artworks/despondent/arisse-02-throw-me-down-a-line.jpg"
-						data-lightbox="despondent-set" data-title="Throw Me Down A Line"><img class="despondent-image"
-							src="assets/artworks/despondent/arisse-02-throw-me-down-a-line.jpg" /></a>
+						data-lightbox="despondent-set" data-title="Throw Me Down A Line"><img loading="lazy"
+							class="despondent-image" width="1160" height="882"
+							src="assets/artworks/despondent/arisse-02-throw-me-down-a-line.jpg" alt="Throw Me Down A Line" /></a>
 
 					<a class="despondent-image-link" href="assets/artworks/despondent/arisse-03-separation-of-concerns.jpg"
-						data-lightbox="despondent-set" data-title="Separation of Concerns"><img class="despondent-image"
-							src="assets/artworks/despondent/arisse-03-separation-of-concerns.jpg" /></a>
+						data-lightbox="despondent-set" data-title="Separation of Concerns"><img loading="lazy"
+							class="despondent-image" width="1192" height="906"
+							src="assets/artworks/despondent/arisse-03-separation-of-concerns.jpg" alt="Separation of Concerns" /></a>
 
 					<a class="despondent-image-link" href="assets/artworks/despondent/arisse-04-coming-out-of-the-darkness.jpg"
-						data-lightbox="despondent-set" data-title="Coming Out of the Darkness"><img class="despondent-image"
-							src="assets/artworks/despondent/arisse-04-coming-out-of-the-darkness.jpg" /></a>
+						data-lightbox="despondent-set" data-title="Coming Out of the Darkness"><img loading="lazy"
+							class="despondent-image" width="1199" height="880"
+							src="assets/artworks/despondent/arisse-04-coming-out-of-the-darkness.jpg"
+							alt="Coming Out of the Darkness" /></a>
 
 					<a class="despondent-image-link"
 						href="assets/artworks/despondent/arisse-05-the-last-thing-thats-holding-me.jpg"
-						data-lightbox="despondent-set" data-title="The Last Thing That's Holding Me"><img class="despondent-image"
-							src="assets/artworks/despondent/arisse-05-the-last-thing-thats-holding-me.jpg" /></a>
+						data-lightbox="despondent-set" data-title="The Last Thing That's Holding Me"><img loading="lazy"
+							class="despondent-image" width="1188" height="887"
+							src="assets/artworks/despondent/arisse-05-the-last-thing-thats-holding-me.jpg"
+							alt="The Last Thing That&#x27;s Holding Me" /></a>
 				</div>
 				<!-- End invisible despondent lightbox -->
 			</div>
 			<div>
 				<a class="rayguns-image-link" href="assets/artworks/rayguns-1.jpeg" data-lightbox="rayguns-set"><img
-						class="rayguns-image" src="assets/thumbs/art/rayguns.png" /></a>
+						loading="lazy" class="rayguns-image" width="600" height="600" src="assets/thumbs/art/rayguns.png"
+						alt="Rayguns artwork" /></a>
 
 				<p><a class="rayguns-image-link" href="assets/artworks/rayguns-1.jpeg" data-lightbox="rayguns-set">Rayguns</a>
 				</p>
 				<!-- start invisible raygun set -->
 				<div style="display:none;">
 					<a class="rayguns-image-link" href="assets/artworks/rayguns-2.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-2.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-2.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="assets/artworks/rayguns-3.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-3.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-3.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-4.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-4.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-4.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-5.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-5.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-5.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-6.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-6.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-6.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-7.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-7.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-7.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-8.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-8.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-8.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-9.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-9.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="2848" height="4288" src="assets/artworks/rayguns-9.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-10.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-10.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="2848" height="4288" src="assets/artworks/rayguns-10.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-11.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-11.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="2848" height="4288" src="assets/artworks/rayguns-11.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-12.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-12.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-12.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-13.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-13.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-13.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-14.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-14.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-14.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-15.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-15.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="4288" height="2848" src="assets/artworks/rayguns-15.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-16.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-16.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="2848" height="4288" src="assets/artworks/rayguns-16.jpeg"
+							alt="Rayguns artwork" /></a>
 
 					<a class="rayguns-image-link" href="/assets/artworks/rayguns-17.jpeg" data-lightbox="rayguns-set"><img
-							class="rayguns-image" src="assets/artworks/rayguns-17.jpeg" /></a>
+							loading="lazy" class="rayguns-image" width="2848" height="4288" src="assets/artworks/rayguns-17.jpeg"
+							alt="Rayguns artwork" /></a>
 				</div>
 				<!-- end invisible raygun set -->
 			</div>
 			<div>
 				<a class="bigger-image-link" href="assets/artworks/arisse_a-bigger-boat.jpg" data-lightbox="bigger-set"
-					data-title="Bigger"><img src="assets/thumbs/art/biggerboat.png" /></a>
-				<a href="https://abiggerboat.tumblr.com/" target="_blank">animated gifs</a>
+					data-title="Bigger"><img loading="lazy" width="600" height="600" src="assets/thumbs/art/biggerboat.png"
+						alt="Bigger" /></a>
+				<a href="https://abiggerboat.tumblr.com/" target="_blank" aria-describedby="new-tab-note">animated gifs</a>
 				<p><a class="bigger-image-link" href="assets/artworks/arisse_a-bigger-boat.jpg" data-lightbox="bigger-set"
 						data-title="Bigger">A Bigger Boat</a></p>
 			</div>
 			<div>
-				<a href="http://alannarisse.com/blog/art/portfolio/wilderness-box/"><img
-						src="assets/thumbs/art/wildernessbox_th.png" /></a>
+				<a href="http://alannarisse.com/blog/art/portfolio/wilderness-box/"><img loading="lazy" width="600" height="600"
+						src="assets/thumbs/art/wildernessbox_th.png" alt="Wilderness Box™" /></a>
 
 				<p><a href="http://alannarisse.com/blog/art/portfolio/wilderness-box/">Wilderness Box&trade;</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/portfolio/bananaphone/"><img
-						src="assets/thumbs/art/bananaphone.png" /></a>
+				<a href="https://alannarisse.com/blog/art/portfolio/bananaphone/"><img loading="lazy" width="2448" height="2448"
+						src="assets/thumbs/art/bananaphone.png" alt="Bananaphone" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/portfolio/bananaphone/">Bananaphone</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/chair-portraits/"><img src="assets/thumbs/art/chairs.png" /></a>
+				<a href="https://alannarisse.com/blog/chair-portraits/"><img loading="lazy" width="600" height="600"
+						src="assets/thumbs/art/chairs.png" alt="Chair Portraits" /></a>
 				<p><a href="https://alannarisse.com/blog/chair-portraits/">Chair Portraits</a></p>
 			</div>
 			<!-- <div>
@@ -614,95 +722,101 @@
 						</div> -->
 			<div>
 				<a class="monsters-image-link" href="assets/artworks/monsters/eye.png" data-lightbox="monsters-set"><img
-						src="assets/thumbs/art/monsters.png" /></a>
+						loading="lazy" width="2448" height="2448" src="assets/thumbs/art/monsters.png" alt="Monsters artwork" /></a>
 
 				<p><a class="monsters-image-link" href="assets/artworks/monsters/eye.png"
 						data-lightbox="monsters-set">Monsters</a></p>
 				<!-- start invisible monsters set -->
 				<div style="display:none;">
 					<a class="monsters-image-link" href="assets/artworks/monsters/egg.png" data-lightbox="monsters-set"><img
-							class="monsters-image" src="assets/artworks/monsters/egg.png" /></a>
+							loading="lazy" class="monsters-image" width="894" height="657" src="assets/artworks/monsters/egg.png"
+							alt="Monsters artwork" /></a>
 
 					<a class="monsters-image-link" href="assets/artworks/monsters/fur.png" data-lightbox="monsters-set"><img
-							class="monsters-image" src="assets/artworks/monsters/iceberg.png" /></a>
+							loading="lazy" class="monsters-image" width="633" height="820" src="assets/artworks/monsters/iceberg.png"
+							alt="Monsters artwork" /></a>
 
 					<a class="monsters-image-link" href="/assets/artworks/monsters/tentacles.png"
-						data-lightbox="monsters-set"><img class="monsters-image" src="assets/artworks/monsters/tentacles.png" /></a>
+						data-lightbox="monsters-set"><img loading="lazy" class="monsters-image" width="803" height="843"
+							src="assets/artworks/monsters/tentacles.png" alt="Monsters artwork" /></a>
 					<a class="monsters-image-link" href="/assets/artworks/monsters/whale.png" data-lightbox="monsters-set"><img
-							class="monsters-image" src="assets/artworks/monsters/whale.png" /></a>
+							loading="lazy" class="monsters-image" width="641" height="865" src="assets/artworks/monsters/whale.png"
+							alt="Monsters artwork" /></a>
 				</div>
 				<!-- end invisible monsters set -->
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/portfolio/chasing-the-whale/"><img
-						src="assets/thumbs/art/whale_pnca.png" /></a>
+				<a href="https://alannarisse.com/blog/art/portfolio/chasing-the-whale/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/whale_pnca.png" alt="Chasing the Whale" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/portfolio/chasing-the-whale/">Chasing the Whale</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/portfolio/fantastic-voyage/"><img
-						src="assets/thumbs/art/fantasticvoyage.png" /></a>
+				<a href="https://alannarisse.com/blog/art/portfolio/fantastic-voyage/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/fantasticvoyage.png" alt="Fantastic Voyage" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/portfolio/fantastic-voyage/">Fantastic Voyage</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/hemipterous/"><img src="assets/thumbs/art/bugs.png" /></a>
+				<a href="https://alannarisse.com/blog/hemipterous/"><img loading="lazy" width="600" height="600"
+						src="assets/thumbs/art/bugs.png" alt="Hemipterous" /></a>
 				<p><a href="https://alannarisse.com/blog/hemipterous/">Hemipterous</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/paintings-and-2d/cavendish/"><img
-						src="assets/thumbs/art/bananas.png" /></a>
+				<a href="https://alannarisse.com/blog/paintings-and-2d/cavendish/"><img loading="lazy" width="600" height="600"
+						src="assets/thumbs/art/bananas.png" alt="Cavendish" /></a>
 				<p><a href="https://alannarisse.com/blog/paintings-and-2d/cavendish/">Cavendish</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/portfolio/i-wanna-be-the-ramones/"><img
-						src="assets/thumbs/art/ramones.png" /></a>
+				<a href="https://alannarisse.com/blog/art/portfolio/i-wanna-be-the-ramones/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/ramones.png" alt="Ramones" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/portfolio/i-wanna-be-the-ramones/">Ramones</a></p>
 			</div>
 
 			<div>
-				<a href="https://alannarisse.com/blog/art/kids-art/pirate-ship-at-smartypants/"><img
-						src="assets/thumbs/art/pirateship.png" /></a>
+				<a href="https://alannarisse.com/blog/art/kids-art/pirate-ship-at-smartypants/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/pirateship.png" alt="Pirate Ship" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/kids-art/pirate-ship-at-smartypants/">Pirate Ship</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/video/someone-tell-me-why/"><img
-						src="assets/thumbs/art/somebodyelse.png" /></a>
+				<a href="https://alannarisse.com/blog/art/video/someone-tell-me-why/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/somebodyelse.png" alt="Somebody Else" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/video/someone-tell-me-why/">Somebody Else</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/portfolio/mfa-work/swissarmy08/"><img
-						src="assets/thumbs/art/multitool.png" /></a>
+				<a href="https://alannarisse.com/blog/art/portfolio/mfa-work/swissarmy08/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/multitool.png" alt="Multitool" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/portfolio/mfa-work/swissarmy08/">Multitool</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/portfolio/what-i-wouldnt-do/"><img
-						src="assets/thumbs/art/wiwd.png" /></a>
+				<a href="https://alannarisse.com/blog/art/portfolio/what-i-wouldnt-do/"><img loading="lazy" width="600"
+						height="600" src="assets/thumbs/art/wiwd.png" alt="What I Wouldn&#x27;t Do" /></a>
 
 				<p><a href="https://alannarisse.com/blog/art/portfolio/what-i-wouldnt-do/">What I Wouldn't Do</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/art/message-from-r-mutt/"><img
-						src="assets/thumbs/art/cleverboy.png" /></a>
+				<a href="https://alannarisse.com/blog/art/message-from-r-mutt/"><img loading="lazy" width="600" height="600"
+						src="assets/thumbs/art/cleverboy.png" alt="Message for R. Mutt (Clever Boy)" /></a>
 				<p><a href="https://alannarisse.com/blog/art/message-from-r-mutt/">Message for R. Mutt (Clever Boy)</a></p>
 			</div>
 			<div>
-				<a href="https://alannarisse.com/blog/colony-collapse-disorder/"><img
-						src="assets/thumbs/art/poisonous.png" /></a>
+				<a href="https://alannarisse.com/blog/colony-collapse-disorder/"><img loading="lazy" width="600" height="600"
+						src="assets/thumbs/art/poisonous.png" alt="Rapture" /></a>
 				<p><a href="https://alannarisse.com/blog/colony-collapse-disorder/">Rapture</a></p>
 			</div>
 		</section>
 		<!-- fine art END -->
 		<section class="grid teaching-section">
 			<h2 class="sect-head">Speaking and Presenting</h2>
-			<div><img src="/assets/photos/alanna-serverless.jpeg" alt="Alanna Risse Artist Talk at PDX Serverless Meetup" />
+			<div><img loading="lazy" width="680" height="510" src="/assets/photos/alanna-serverless.jpeg"
+					alt="Alanna Risse Artist Talk at PDX Serverless Meetup" />
 				<p>Alanna Risse Artist Talk at PDX Serverless Meetup</p>
 			</div>
-			<div><img src="/assets/photos/slide-neuro-talk.png" alt="" />
+			<div><img loading="lazy" width="2164" height="1220" src="/assets/photos/slide-neuro-talk.png" alt="" />
 				<p>Week Of Teaching, PSU Office of Academic Excellence, How Learning About My Own Neurodivergence Made Me a
 					Better Teacher</p>
 			</div>
@@ -710,32 +824,34 @@
 		</section>
 		<section class="grid writing-section" id="writing">
 			<h2 class="sect-head">Writing</h2>
-			<div><img
-					src="https://images.unsplash.com/photo-1521798509035-1c05acf2d840?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1316&q=80">
-				<h3><a href="https://substack.com/@bananaphone/p-187674710" target="_blank">Send-A-Boop</a></h3>
+			<div><img loading="lazy" src="assets/thumbs/sendathumb.png" alt="">
+				<h3><a href="https://substack.com/@bananaphone/p-187674710" target="_blank"
+						aria-describedby="new-tab-note">Send-A-Boop</a></h3>
 				<p>I built a fun app using Claude Code that sends cute animal pics to your friends. Here are my thoughts. <a
-						class="readmore" href="https://substack.com/@bananaphone/p-187674710" target="_blank">Read More >>></a></p>
+						class="readmore" href="https://substack.com/@bananaphone/p-187674710" target="_blank"
+						aria-describedby="new-tab-note">Read Send-A-Boop</a></p>
 			</div>
-			<div><img
-					src="https://images.unsplash.com/photo-1521798509035-1c05acf2d840?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1316&q=80">
+			<div><img loading="lazy" src="assets/thumbs/cheesing.webp" alt="">
 				<h3>
-					<a href="https://substack.com/@bananaphone/p-183957970" target="_blank">Cheesing In America</a>
+					<a href="https://substack.com/@bananaphone/p-183957970" target="_blank"
+						aria-describedby="new-tab-note">Cheesing In America</a>
 				</h3>
 				<p>James L Kraft, Anti-coagulants, Government Cheese, and Cheese Caves <a class="readmore"
-						href="https://substack.com/@bananaphone/p-183957970" target="_blank">Read More >>></a></p>
+						href="https://substack.com/@bananaphone/p-183957970" target="_blank" aria-describedby="new-tab-note">Read
+						Cheesing In America</a></p>
 			</div>
-			<div><img
-					src="https://images.unsplash.com/photo-1521798509035-1c05acf2d840?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1316&q=80">
-				<h3><a href="https://substack.com/@bananaphone/p-176779456" target="_blank">Dogs and Heart Strings</a></h3>
+			<div><img loading="lazy" src="assets/thumbs/laney.webp" alt="">
+				<h3><a href="https://substack.com/@bananaphone/p-176779456" target="_blank" aria-describedby="new-tab-note">Dogs
+						and Heart Strings</a></h3>
 				<p>Volunteering at the Oregon Humane Society. <a class="readmore"
-						href="https://substack.com/@bananaphone/p-176779456">Read More
-						>>></a></p>
+						href="https://substack.com/@bananaphone/p-176779456">Read Dogs and Heart Strings</a></p>
 			</div>
-			<div><img
-					src="https://images.unsplash.com/photo-1521798509035-1c05acf2d840?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1316&q=80">
-				<h3><a href="https://substack.com/@bananaphone/p-164679697" target="_blank">Letter to a Stranger</a></h3>
+			<div><img loading="lazy" src="assets/thumbs/you-are-beau.jpg" alt="">
+				<h3><a href="https://substack.com/@bananaphone/p-164679697" target="_blank"
+						aria-describedby="new-tab-note">Letter to a Stranger</a></h3>
 				<p>Cleaning up broken glass and making the world a tiny bit better <a
-						href="https://substack.com/@bananaphone/p-164679697" target="_blank">Read More >>></a></p>
+						href="https://substack.com/@bananaphone/p-164679697" target="_blank" aria-describedby="new-tab-note">Read
+						Letter to a Stranger</a></p>
 			</div>
 			<!-- <div class="double-col">
 				<article>
@@ -754,9 +870,10 @@
 				</article>
 			</div> -->
 		</section>
-		<a href="https://alannarisse.github.io/internet-fun/index.html" target="_blank">
+		<button type="button" id="portal-motion" aria-pressed="false" hidden>Pause portal animation</button>
+		<a href="https://alannarisse.github.io/internet-fun/index.html" target="_blank" aria-describedby="new-tab-note">
 			<section class="tunnel-section" id="tunnel">
-				<img src="assets/images/spiral.png">
+				<img loading="lazy" width="2605" height="1319" src="assets/images/spiral.png" alt="">
 				<h2 class="mystery">Mystery Portal</h2>
 			</section>
 		</a>
@@ -765,80 +882,31 @@
 
 	<footer>
 		<ul>
-			<li><a href="https://linkedin.com/in/alanna-risse-portland/" target="_blank"><img src="assets/icons/linkedin.svg"
-						class="soc-icon"></a></li>
-			<li><a href="https://github.com/alannarisse" target="_blank"><img src="assets/icons/github.svg"
-						class="soc-icon"></a></li>
-			<li><a href="https://instagram.com/alannarisse" target="_blank"><img src="assets/icons/instagram.svg"
-						class="soc-icon"></a></li>
-			<li><a href="https://youtube.com/@AlannaRisse" target="_blank"><img src="assets/icons/youtube.svg"
-						class="soc-icon"></a></li>
+			<li><a href="https://linkedin.com/in/alanna-risse-portland/" target="_blank" aria-describedby="new-tab-note"><img
+						loading="lazy" src="assets/icons/linkedin.svg" class="soc-icon" alt="LinkedIn profile"></a></li>
+			<li><a href="https://github.com/alannarisse" target="_blank" aria-describedby="new-tab-note"><img loading="lazy"
+						src="assets/icons/github.svg" class="soc-icon" alt="GitHub profile"></a></li>
+			<li><a href="https://instagram.com/alannarisse" target="_blank" aria-describedby="new-tab-note"><img
+						loading="lazy" src="assets/icons/instagram.svg" class="soc-icon" alt="Instagram profile"></a></li>
+			<li><a href="https://youtube.com/@AlannaRisse" target="_blank" aria-describedby="new-tab-note"><img loading="lazy"
+						src="assets/icons/youtube.svg" class="soc-icon" alt="YouTube channel"></a></li>
+		</ul>
 	</footer>
-</body>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-<script>
-
-
-	let banners = document.querySelectorAll("section")
-
-	banners.forEach((element) => {
-		let headings = element.querySelectorAll("h1, h2")
-
-
-		let tl = gsap.timeline()
-			.from(headings, { rotate: -5, x: -200, opacity: 0, scale: .6, stagger: 0.1 }, 0)
-			.to(headings, { rotate: 0 }, 0)
-
-		ScrollTrigger.create({
-			trigger: element,
-			start: "top 70%",
-			toggleActions: "play none none reverse",
-			ease: 'back',
-			animation: tl
-		})
-
-	})
-</script>
-<script src="vendor/lightbox2/js/lightbox-plus-jquery.min.js"></script>
-<script>
-	function myFunction() {
-		var x = document.getElementById("myTopnav");
-		if (x.className === "topnav") {
-			x.className += " responsive";
-		} else {
-			x.className = "topnav";
-		}
-	}
-</script>
-<script src="js/development-asides.js"></script>
-<script src="js/testimonials.js"></script>
-<!-- start of testimonials -->
-<script src="https://code.jquery.com/jquery-3.6.3.min.js"
-	integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
-<script>
-	let count = 0
-
-	function countTimer(count) {
-		count = Math.floor(Math.random() * DATA.length)
-		let words = $('.words').html(`${DATA[count].testimonial}`)
-		let person = $('.person').html(`${DATA[count].by}`)
-		setTimeout(() => {
-			wordsFunc(count)
-		}, 6000)
-	}
-
-	function wordsFunc(count) {
-		// for (i = 0; i < DATA.length; i++) {
-		let words = $('.words').html(`${DATA[count].testimonial}`)
-		let person = $('.person').html(`${DATA[count].by}`)
-		countTimer()
-		// }
-	}
-	$(countTimer())
-</script>
-
+	<dialog id="art-gallery" aria-labelledby="gallery-title">
+		<h2 id="gallery-title">Artwork gallery</h2>
+		<button type="button" id="gallery-close" autofocus>Close gallery</button>
+		<figure><img id="gallery-image" alt="">
+			<figcaption id="gallery-caption"></figcaption>
+		</figure>
+		<p id="gallery-status" role="status"></p>
+		<p id="gallery-error" role="alert" hidden>Image could not be loaded.</p>
+		<div class="gallery-controls"><button type="button" id="gallery-prev">Previous image</button><button type="button"
+				id="gallery-next">Next image</button></div>
+	</dialog>
+	<script src="js/navigation.js"></script>
+	<script src="js/development-asides.js"></script>
+	<script src="js/testimonials.js"></script>
+	<script src="js/home-interactions.js"></script>
 </body>
 
 </html>

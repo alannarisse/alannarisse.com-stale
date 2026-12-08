@@ -3,14 +3,14 @@
   let activeTrigger = null;
   let openedAtScrollY = 0;
 
-  function closeAside(restoreFocus = false) {
+  function closeAside(restoreFocus = true) {
     if (!visibleAside) return;
 
     visibleAside.classList.add('no-opac');
     visibleAside.setAttribute('aria-hidden', 'true');
     visibleAside.inert = true;
     activeTrigger.setAttribute('aria-expanded', 'false');
-    if (restoreFocus) activeTrigger.focus();
+    if (restoreFocus) activeTrigger.focus({ preventScroll: true });
     visibleAside = null;
     activeTrigger = null;
   }
@@ -32,7 +32,7 @@
       aside.setAttribute('aria-hidden', 'false');
       aside.inert = false;
       trigger.setAttribute('aria-expanded', 'true');
-      aside.querySelector('.aside-close').focus({ preventScroll: true });
+      (aside.querySelector('.aside-close') || aside).focus({ preventScroll: true });
       return;
     }
 
@@ -42,6 +42,10 @@
     } else if (!visibleAside.contains(event.target)) {
       closeAside();
     }
+  });
+
+  document.addEventListener('focusin', (event) => {
+    if (visibleAside && !visibleAside.contains(event.target)) closeAside(false);
   });
 
   document.addEventListener('keydown', (event) => {
